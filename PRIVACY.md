@@ -1,0 +1,39 @@
+# ChessScan: Move Analyzer
+
+## Privacy policy
+
+Effective December 18, 2026
+
+ChessScan: Move Analyzer runs board recognition and chess analysis on your device. No account is needed. The app does not transmit your games, screen images or clipboard contents to the developer.
+
+## What you choose to open
+
+**Board images.** When you select an image using Android’s picker, ChessScan reads that image to identify the pieces. It does not request access to your entire photo library. The app releases its image buffers after processing and does not save a copy. Your original stays with the provider you selected.
+
+**Positions and moves.** ChessScan processes board layouts, game history and suggestions locally. Tap Paste FEN to read text from your clipboard and load a position code. The app does not monitor the clipboard in the background. Android may retain temporary activity state to restore a position.
+
+## Screen sharing in the direct APK
+
+The Google Play edition works without screen capture. The separate overlay edition asks you for Android’s display and screen sharing permissions. When you start scanning, the app can access the entire visible screen, including information outside the board. Close private content first.
+
+Auto checks the board area repeatedly, including while another app is in front. It can search the full display again after a resize or a lost board. Frames and learned piece shapes stay in memory. No screen recording or audio is saved or uploaded. Pause suspends scanning. Use ×, Stop overlay or the notification’s Stop action to end screen access.
+
+## Storage and deletion
+
+ChessScan keeps settings such as hint preferences and playback speed in app storage. Offline engine files also stay there. The app does not keep a server-side game history. To reset local data, use Android Settings → Apps → ChessScan → Storage → Clear storage, or uninstall the app. Files you export and original images can be deleted separately from your device or chosen provider.
+
+## External services and contact
+
+There are no ads, analytics SDKs or in-app tracking. ChessScan has no internet permission. Links you choose to open use your browser or email app. Their providers, the image picker provider, Google Play and the host of this website may process data under their own policies.
+
+If you email support, Bakul Ahmed receives the address, message and attachments you choose to send. These are used to respond to your request and kept as needed for support or legal obligations. You may request deletion by email. Please omit personal screenshots, account credentials and other private information.
+
+## Security and policy changes
+
+ChessScan uses Android’s app storage and system permission controls. See the [security page](SECURITY.md) for reporting instructions. Updates to this policy will appear here with a revised effective date.
+
+## Privacy contact
+
+Bakul Ahmed · ChessScan: Move Analyzer
+
+[that.bakul@gmail.com](mailto:that.bakul@gmail.com) · [bakul.tech](https://bakul.tech/)
