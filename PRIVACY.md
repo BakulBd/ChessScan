@@ -12,6 +12,12 @@ ChessScan: Move Analyzer runs board recognition and chess analysis on your devic
 
 **Positions and moves.** ChessScan processes board layouts, game history and suggestions locally. Tap Paste FEN to read text from your clipboard and load a position code. The app does not monitor the clipboard in the background. Android may retain temporary activity state to restore a position.
 
+## Children and families
+
+ChessScan is intended for ages six and up. The practice board works without a profile, email address, age or real name. ChessScan has no chat, social feed, advertising or location features. Board recognition and move suggestions run on the device for all ages. The Play edition’s floating board shows a local game in Android picture-in-picture. It cannot see other apps.
+
+Children should ask a parent or guardian before opening a link, choosing an image or contacting support. Choose pictures that show only the chessboard. Parents can contact Bakul Ahmed at [that.bakul@gmail.com](mailto:that.bakul@gmail.com) with privacy questions or to request deletion of information sent to support. Please leave children’s personal details out of emails.
+
 ## Screen sharing in the direct APK
 
 The Google Play edition works without screen capture. The separate overlay edition asks you for Android’s display and screen sharing permissions. When you start scanning, the app can access the entire visible screen, including information outside the board. Close private content first.
