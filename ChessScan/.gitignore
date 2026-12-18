@@ -1,0 +1,6 @@
+build/
+app/src/main/assets/*.nnue
+app/src/main/jniLibs/
+*.p12
+*.jks
+__pycache__/

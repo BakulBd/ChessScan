@@ -16,19 +16,19 @@ Game review saves the completed games you choose to import, including names, mov
 
 ## Children and families
 
-ChessScan is intended for ages six and up. The practice board works without a profile, email address, age or real name. ChessScan has no chat, social feed, advertising or location features. Board recognition and move suggestions run on the device for all ages. The Play edition’s floating board shows a local game in Android picture-in-picture. It cannot see other apps.
+ChessScan is intended for ages six and up. The practice board works without a profile, email address, age or real name. ChessScan has no chat, social feed, advertising or location features. Board recognition and move suggestions run on the device for all ages. Float shows a local game in Android picture-in-picture. Start overlay offers optional screen sharing for practice.
 
-Children should ask a parent or guardian before opening a link, choosing an image or game file, enabling archive checks in the direct edition or contacting support. Choose pictures that show only the chessboard. Parents can contact Bakul Ahmed at [that.bakul@gmail.com](mailto:that.bakul@gmail.com) with privacy questions or to request deletion of information sent to support. Please leave children’s personal details out of emails.
+Children should ask a parent or guardian before opening a link, choosing an image or game file, enabling archive checks or contacting support. Choose pictures that show only the chessboard. Parents can contact Bakul Ahmed at [that.bakul@gmail.com](mailto:that.bakul@gmail.com) with privacy questions or to request deletion of information sent to support. Please leave children’s personal details out of emails.
 
-## Screen sharing in the direct APK
+## Screen sharing
 
-The Google Play edition works without screen capture. The separate overlay edition asks you for Android’s display and screen sharing permissions. When you start scanning, the app can access the entire visible screen, including information outside the board. Close private content first.
+Practice, Float and local reviews work without screen sharing. Start overlay requests Android’s display and screen sharing permissions. Find board scans after you approve and ChessScan steps aside. Manual waits for Start scan. When you start scanning, the app can access the entire visible screen, including information outside the board. Close private content first.
 
-Auto checks the board area repeatedly, including while another app is in front. It can search the full display again after a resize or a lost board. Frames and learned piece shapes stay in memory. No screen recording or audio is saved or uploaded. Pause suspends scanning. Use ×, Stop overlay or the notification’s Stop action to end screen access.
+Auto checks the board area repeatedly, including while another app is in front. It can search the full display again after a resize or a lost board. Frames and learned piece shapes stay in memory. No screen recording or audio is saved or uploaded. Choosing Local board ends sharing and lets you enter moves on a local copy. Pause suspends scanning. Use ×, Stop overlay or the notification’s Stop action to end screen access.
 
-## Optional public game checks in the direct APK
+## Optional public game checks
 
-The separate direct edition has internet access. If you choose Connect in Game review and confirm, it sends the public username you entered to the Chess.com public archive over HTTPS. Chess.com receives the username, IP address and normal connection information, including app version. No password is requested. ChessScan downloads public finished games for local review. It never sends your scans, practice positions or review results to the archive.
+The app uses internet access for optional public game checks. If you choose Connect in Game review and confirm, it sends the public username you entered to the Chess.com public archive over HTTPS. Chess.com receives the username, IP address and normal connection information, including app version. No password is requested. ChessScan downloads public finished games for local review. It never sends your scans, practice positions or review results to the archive.
 
 Checks can run when you return and periodically in the background, including after a restart. Game review → Disconnect ends future checks and clears the saved username and sync settings. A request already sent may complete. Delete saved reviews separately. Chess.com handles requests under its own [privacy policy](https://www.chess.com/legal/privacy).
 
@@ -38,7 +38,7 @@ ChessScan keeps settings such as hint preferences and playback speed in app stor
 
 ## External services and contact
 
-There are no ads, analytics SDKs or in-app tracking. The Google Play edition has no internet permission. Links you choose to open use your browser or email app. Their providers, the image picker provider, Google Play and the host of this website may process data under their own policies.
+There are no ads, analytics SDKs or in-app tracking. Links you choose to open use your browser or email app. Their providers, the image picker provider, Google Play and the host of this website may process data under their own policies.
 
 If you email support, Bakul Ahmed receives the address, message and attachments you choose to send. These are used to respond to your request and kept as needed for support or legal obligations. You may request deletion by email. Please omit personal screenshots, account credentials and other private information.
 

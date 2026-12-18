@@ -1,0 +1,48 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.boardlight" android:versionCode="12" android:versionName="1.7.2">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="36"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <application android:theme="@style/AppTheme" android:icon="@mipmap/launcher" android:label="ChessScan: Move Analyzer" android:allowBackup="false" android:extractNativeLibs="true" android:usesCleartextTraffic="false" android:resizeableActivity="true">
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTop"
+            android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".StudioActivity" android:exported="false" android:supportsPictureInPicture="true"
+            android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|keyboardHidden"
+            android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".InfoActivity" android:exported="false"/>
+        <activity android:name=".BotActivity" android:exported="false"/>
+        <activity android:name=".ReportActivity" android:exported="false"/>
+        <activity android:name=".ReviewActivity" android:exported="true" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+                <data android:mimeType="application/x-chess-pgn"/>
+                <data android:mimeType="application/vnd.chess-pgn"/>
+                <data android:mimeType="application/pgn"/>
+                <data android:mimeType="text/x-pgn"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:mimeType="application/x-chess-pgn"/>
+                <data android:mimeType="application/vnd.chess-pgn"/>
+                <data android:mimeType="application/pgn"/>
+                <data android:mimeType="text/x-pgn"/>
+            </intent-filter>
+        </activity>
+        <service android:name=".ArchiveJob" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="true"/>
+        <service android:name=".OverlayService" android:exported="false" android:foregroundServiceType="mediaProjection"/>
+    </application>
+</manifest>
