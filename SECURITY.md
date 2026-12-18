@@ -12,7 +12,7 @@ Use a sample position and remove personal data. Keep passwords, access tokens, p
 
 ## Protect your screen
 
-Board images and position codes are analyzed on the device. The Play edition does not need screen sharing. In the overlay edition, close sensitive apps before sharing. Use × or the Stop notification action to end the session. You can revoke display-over-other-apps access in Android Settings.
+Board images and position codes are analyzed on the device. The Play edition does not need screen sharing. In the overlay edition, close sensitive apps before sharing. Use × or the Stop notification action to end the session. You can revoke display-over-other-apps access in Android Settings. Only import PGN files from sources you trust. Optional public archive sync in the direct edition needs only a public username. Never enter a password. Use Game review → Disconnect to stop checks and delete any saved reviews separately.
 
 ## Install updates safely
 
